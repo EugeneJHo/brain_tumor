@@ -1,0 +1,31 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (keep out of git; download from Kaggle)
+Training/
+Testing/
+
+# ML / logs / outputs
+*.h5
+*.keras
+*.ckpt
+*.log
+logs/
+
